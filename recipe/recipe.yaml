@@ -1,5 +1,5 @@
 context:
-  version: "6.2.0"
+  version: "6.3.0"
 
 package:
   name: logfire-api
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/l/logfire-api/logfire_api-${{ version }}.tar.gz
-    sha256: f4583a9c818fc4638a53d43c2de8f8850eeac897272db674548db14775db97ea
+    sha256: 5605b2f6a7271f3436e4397736aa65ebff8f260fec09a7b9e062b6c4b714cc4e
   - url: https://raw.githubusercontent.com/pydantic/logfire/refs/heads/main/LICENSE
     sha256: 035507b8a1e787a16c7f138f092557a30a8ee9cc9cef6e84d11546ee3b9a45cd
 
